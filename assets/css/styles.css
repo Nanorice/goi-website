@@ -613,6 +613,12 @@ img {
     background-position: center;
     background-repeat: no-repeat;
 }
+.page-hero.other-products {
+    background-image: url("../img/other-products.png") !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
 .page-hero.quality-hero {
     background-image: url("../img/heroPage.png") !important;
     background-size: cover;
