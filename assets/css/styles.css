@@ -517,6 +517,95 @@ img {
   margin: 0
 }
 
+.other-products-section {
+  background: #f5f8f6;
+  scroll-margin-top: 24px;
+}
+
+.other-products-heading {
+  max-width: 760px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.other-products-heading h2 {
+  margin: 0 0 12px;
+  font-size: clamp(32px, 5vw, 48px);
+  color: var(--ink);
+}
+
+.other-products-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+.other-products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.other-product-card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  background: #fff;
+}
+
+.other-product-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  min-height: 330px;
+}
+
+.other-product-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  align-self: start;
+  display: block;
+  object-fit: cover;
+}
+
+.other-product-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 34px;
+}
+
+.other-product-title {
+  margin-bottom: 14px;
+  font-size: 28px;
+  font-weight: var(--font-weight-extrabold);
+  color: var(--ink);
+}
+
+.other-product-description {
+  margin-bottom: 26px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.other-product-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 11px 18px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: var(--font-weight-extrabold);
+  text-decoration: none;
+}
+
+.other-product-button:hover {
+  background: var(--ink);
+  color: #fff;
+}
+
 .cta {
   background: linear-gradient(115deg, var(--ink), #0d5d56);
   color: white;
@@ -619,6 +708,30 @@ img {
     background-position: center;
     background-repeat: no-repeat;
 }
+.page-hero.smart-lock-hero {
+    background-image: url("../img/智能锁.png") !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.page-hero.cable-hero {
+    background-image: url("../img/电缆.png") !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.page-hero.fire-door-hero {
+    background-image: url("../img/防火门.png") !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.page-hero.coating-hero {
+    background-image: url("../img/涂料.png") !important;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
 .page-hero.quality-hero {
     background-image: url("../img/heroPage.png") !important;
     background-size: cover;
@@ -635,6 +748,28 @@ img {
   font-size: 18px;
   max-width: 760px;
   color: #000000
+}
+
+.product-detail-intro {
+  max-width: 900px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.product-detail-intro h2 {
+  margin: 0;
+  font-size: clamp(30px, 4vw, 46px);
+  color: var(--ink);
+}
+
+.presentation-viewer {
+  min-height: 720px;
+}
+
+.presentation-viewer iframe {
+  width: 100%;
+  min-height: 720px;
+  border: 0;
 }
 
 .breadcrumb {
@@ -846,6 +981,10 @@ textarea {
     grid-template-columns: repeat(2, minmax(0, 1fr))
   }
 
+  .other-products-grid {
+    grid-template-columns: 1fr
+  }
+
   .story-copy {
     padding-left: 0
   }
@@ -889,6 +1028,25 @@ textarea {
   .statrow,
   .footer-grid {
     grid-template-columns: 1fr
+  }
+
+  .other-products-heading {
+    margin-bottom: 32px;
+  }
+
+  .other-product-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .other-product-image {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+  }
+
+  .other-product-copy {
+    padding: 26px;
   }
 
   .hero h1 {
