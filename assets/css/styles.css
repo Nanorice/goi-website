@@ -709,25 +709,25 @@ img {
     background-repeat: no-repeat;
 }
 .page-hero.smart-lock-hero {
-    background-image: url("../img/智能锁.png") !important;
+    background-image: url("../img/智能锁背景.png") !important;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 .page-hero.cable-hero {
-    background-image: url("../img/电缆.png") !important;
+    background-image: url("../img/电缆背景.png") !important;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 .page-hero.fire-door-hero {
-    background-image: url("../img/防火门.png") !important;
+    background-image: url("../img/防火门背景.png") !important;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 .page-hero.coating-hero {
-    background-image: url("../img/涂料.png") !important;
+    background-image: url("../img/涂料背景.png") !important;
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -741,7 +741,7 @@ img {
 .page-hero h1 {
   font-size: 64px;
   max-width: 900px;
-  color: #0c4e13;
+  color: rgba(0, 0, 0, 0.6);
 }
 
 .page-hero p {
