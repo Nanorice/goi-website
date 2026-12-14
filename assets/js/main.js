@@ -221,6 +221,85 @@ if (menuBtn && menu) {
   menuBtn.addEventListener('click', () => menu.classList.toggle('open'));
 }
 
+const presentationPages = document.querySelector('.presentation-pages');
+if (presentationPages) {
+  const pageCount = Number(presentationPages.dataset.pageCount);
+  const pageBase = presentationPages.dataset.presentationBase;
+
+  for (let pageNumber = 1; pageNumber <= pageCount; pageNumber += 1) {
+    const page = document.createElement('img');
+    page.src = `${pageBase}/page-${String(pageNumber).padStart(3, '0')}.webp`;
+    page.alt = `Smart Lock Product Presentation - Page ${pageNumber}`;
+    page.loading = pageNumber <= 2 ? 'eager' : 'lazy';
+    page.decoding = 'async';
+    presentationPages.append(page);
+  }
+}
+
+const productCarousel = document.querySelector('.grid3');
+const carouselPrevious = document.querySelector('.grid3-prev');
+const carouselNext = document.querySelector('.grid3-next');
+
+if (productCarousel) {
+  const originalCards = Array.from(productCarousel.querySelectorAll('.card'));
+  originalCards.forEach((card) => {
+    const clone = card.cloneNode(true);
+    clone.setAttribute('aria-hidden', 'true');
+    clone.querySelectorAll('a, button').forEach((element) => {
+      element.tabIndex = -1;
+    });
+    productCarousel.append(clone);
+  });
+
+  const getCardStep = () => {
+    const card = productCarousel.querySelector('.card');
+    if (!card) return 0;
+    const gap = parseFloat(getComputedStyle(productCarousel).gap) || 0;
+    return card.getBoundingClientRect().width + gap;
+  };
+  const getLoopWidth = () => {
+    const gap = parseFloat(getComputedStyle(productCarousel).gap) || 0;
+    return originalCards.reduce((width, card) => {
+      return width + card.getBoundingClientRect().width;
+    }, 0) + originalCards.length * gap;
+  };
+
+  const moveCarousel = (direction) => {
+    const step = getCardStep();
+    const loopWidth = getLoopWidth();
+
+    if (direction > 0 && productCarousel.scrollLeft >= loopWidth - 2) {
+      productCarousel.scrollTo({ left: 0, behavior: 'smooth' });
+    } else if (direction < 0 && productCarousel.scrollLeft <= 2) {
+      productCarousel.scrollTo({ left: loopWidth - step, behavior: 'smooth' });
+    } else {
+      productCarousel.scrollBy({ left: step * direction, behavior: 'smooth' });
+    }
+  };
+
+  carouselPrevious?.addEventListener('click', () => moveCarousel(-1));
+  carouselNext?.addEventListener('click', () => moveCarousel(1));
+
+  let previousTimestamp = performance.now();
+  const carouselSpeed = 24;
+  let scrollAccumulator = 0;
+
+  const animateCarousel = (timestamp) => {
+    const elapsed = (timestamp - previousTimestamp) / 1000;
+    previousTimestamp = timestamp;
+    scrollAccumulator += carouselSpeed * elapsed;
+    const pixelStep = Math.floor(scrollAccumulator);
+    scrollAccumulator -= pixelStep;
+    let nextScroll = productCarousel.scrollLeft + pixelStep;
+    const loopWidth = getLoopWidth();
+    if (nextScroll >= loopWidth) nextScroll -= loopWidth;
+    productCarousel.scrollLeft = nextScroll;
+    window.requestAnimationFrame(animateCarousel);
+  };
+
+  window.requestAnimationFrame(animateCarousel);
+}
+
 const navContainer = document.querySelector('.nav .container');
 const languageButton = document.createElement('button');
 languageButton.className = 'language-toggle';

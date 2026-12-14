@@ -10,18 +10,24 @@
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
-<body>
+<body class="contact-page">
     <nav class="nav">
-        <div class="container"><a class="brand" href="index.html"><img
-                    src="assets/img/golden-ocean-logo.png"><span>Golden Ocean Industrial</span></a><button
-                class="menu-toggle">☰</button>
-            <div class="navlinks"><a href="index.html">Home</a><a
-                    href="products/alginate-oligosaccharide.html">AOS</a><a href="products/hpmc-capsules.html">HPMC
-                    Capsules</a><a href="quality.html">Quality</a><a href="about.html">About</a><a
-                    href="contact.html">Contact</a></div>
+        <div class="container"><a class="brand" href="index.html">
+                <img src="assets/img/golden-ocean-logo.png" alt="Golden Ocean Industrial">
+                <span class="brand-text">Golden Ocean Industrial</span>
+            </a><button class="menu-toggle" aria-label="Menu">☰</button>
+            <div class="navlinks"><a href="index.html">Home</a>
+                <div class="drop"><a href="#products">Products ▾</a>
+                    <div class="dropmenu">
+                        <a href="products/alginate-oligosaccharide.html"><strong>Alginate Oligosaccharide</strong><br><small>Featured marine-derived ingredient</small></a>
+                        <a href="products/hpmc-capsules.html"><strong>HPMC Empty Capsules</strong><br><small>Vegetarian capsule shells</small></a>
+                        <a href="products/other-product.html"><strong>Other Products</strong><br><small>Smart Locker, Cable, Fire Doors</small></a>
+                    </div>
+                </div><a href="quality.html">Quality</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+            </div><a class="btn primary" href="contact.html">Request a Quote →</a>
         </div>
     </nav>
-    <header class="page-hero">
+    <header class="page-hero contact-hero">
         <div class="container">
             <div class="eyebrow">Request a sample or quote</div>
             <h1>Tell us what you’re developing.</h1>
@@ -67,12 +73,12 @@
                         </div>
                     </form>
                 </div>
-                <div class="prose">
+                <div class="prose contact-details">
                     <h2>Golden Ocean Industrial Co., Ltd.</h2>
-                    <p><strong>Email</strong><br><a
+                    <p class="contact-detail"><strong>Email</strong><a
                             href="mailto:goldenoceancanada@gmail.com">goldenoceancanada@gmail.com</a></p>
-                    <p><strong>Telephone</strong><br>604-207-0057</p>
-                    <p><strong>Address</strong><br>Unit 140, 8877 Odlin Crescent<br>Richmond, BC V6X 3Z7<br>Canada</p>
+                    <p class="contact-detail"><strong>Telephone</strong><span>604-207-0057</span></p>
+                    <p class="contact-detail"><strong>Address</strong><span>Unit 140, 8877 Odlin Crescent<br>Richmond, BC V6X 3Z7<br>Canada</span></p>
                     <div class="notice">For AOS, please include intended application and market. We can then determine
                         which technical documents are appropriate to provide for your evaluation.</div>
                 </div>
