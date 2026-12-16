@@ -225,11 +225,12 @@ const presentationPages = document.querySelector('.presentation-pages');
 if (presentationPages) {
   const pageCount = Number(presentationPages.dataset.pageCount);
   const pageBase = presentationPages.dataset.presentationBase;
+  const altPrefix = presentationPages.dataset.altPrefix || 'Smart Lock Product Presentation';
 
   for (let pageNumber = 1; pageNumber <= pageCount; pageNumber += 1) {
     const page = document.createElement('img');
     page.src = `${pageBase}/page-${String(pageNumber).padStart(3, '0')}.webp`;
-    page.alt = `Smart Lock Product Presentation - Page ${pageNumber}`;
+    page.alt = `${altPrefix} - Page ${pageNumber}`;
     page.loading = pageNumber <= 2 ? 'eager' : 'lazy';
     page.decoding = 'async';
     presentationPages.append(page);
