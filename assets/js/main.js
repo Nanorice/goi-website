@@ -212,7 +212,11 @@ const chineseTranslations = new Map(Object.entries({
   "Need size, colour or volume options?": "需要了解规格、颜色或供货量选项？",
   "Send your target shell size and approximate quantity for a commercial discussion.": "请告知目标胶囊壳规格及预估数量，以便进一步商务沟通。",
   "Request capsule quote →": "申请胶囊报价 →",
-  "Canadian access": "加拿大本地服务"
+  "Canadian access": "加拿大本地服务",
+  "View details": "查看详情",
+  "Download PDF ↓": "下载 PDF ↓",
+  "Close details": "关闭详情",
+  "A matching detail image has not been identified for this model.": "目前尚未找到此型号对应的详细图。"
 }));
 
 const menuBtn = document.querySelector('.menu-toggle');
@@ -235,6 +239,66 @@ if (presentationPages) {
     page.decoding = 'async';
     presentationPages.append(page);
   }
+}
+
+const smartLockGrid = document.querySelector('.smart-lock-grid');
+const smartLockDialog = document.querySelector('.smart-lock-detail-dialog');
+
+if (smartLockGrid && smartLockDialog) {
+  const smartLockDialogTitle = smartLockDialog.querySelector('#smart-lock-detail-title');
+  const smartLockDialogClose = smartLockDialog.querySelector('.smart-lock-detail-close');
+  const smartLockDialogNote = smartLockDialog.querySelector('.smart-lock-detail-note');
+  const smartLockDetailGallery = smartLockDialog.querySelector('.smart-lock-detail-gallery');
+  let invokingSmartLockCard;
+
+  const openSmartLockDetails = (card) => {
+    const model = card.dataset.model || card.querySelector('h3')?.textContent.trim() || '';
+    const detailFiles = (card.dataset.details || '').split(',').map(file => file.trim()).filter(Boolean);
+    const useChinese = document.documentElement.lang === 'zh-CN';
+    const imageSources = detailFiles.length
+      ? detailFiles.map(file => `../assets/img/smart-lock-details/${file}`)
+      : [card.querySelector('img')?.getAttribute('src')].filter(Boolean);
+
+    smartLockDialogTitle.textContent = `${model} ${useChinese ? '产品详情' : 'Product details'}`;
+    smartLockDialogClose.setAttribute('aria-label', useChinese ? '关闭详情' : 'Close details');
+    smartLockDialogNote.textContent = useChinese
+      ? '目前尚未找到此型号对应的详细图。'
+      : 'A matching detail image has not been identified for this model.';
+    smartLockDialogNote.hidden = detailFiles.length > 0;
+    smartLockDetailGallery.replaceChildren();
+
+    imageSources.forEach((source, index) => {
+      const image = document.createElement('img');
+      image.src = source;
+      image.alt = `${model} ${useChinese ? '详细图片' : 'detail image'} ${index + 1}`;
+      image.decoding = 'async';
+      smartLockDetailGallery.append(image);
+    });
+
+    invokingSmartLockCard = card;
+    smartLockDialog.showModal();
+    smartLockDialogClose.focus();
+  };
+
+  smartLockGrid.addEventListener('click', (event) => {
+    const card = event.target.closest('.smart-lock-card');
+    if (card) openSmartLockDetails(card);
+  });
+
+  smartLockDialogClose.addEventListener('click', () => smartLockDialog.close());
+  smartLockDialog.addEventListener('click', (event) => {
+    if (event.target === smartLockDialog) smartLockDialog.close();
+  });
+  smartLockDialog.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      smartLockDialog.close();
+    }
+  });
+  smartLockDialog.addEventListener('close', () => {
+    invokingSmartLockCard?.focus();
+    invokingSmartLockCard = null;
+  });
 }
 
 const productCarousel = document.querySelector('.grid3');
