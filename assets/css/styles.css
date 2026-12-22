@@ -537,7 +537,7 @@ img {
   gap: 18px
 }
 
-.feature-grid.capsule-feature-grid {
+.feature-grid.feature-grid-four {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   grid-template-rows: auto
 }
@@ -889,6 +889,10 @@ img {
 
 .products-page h2 {
   color: #062B50;
+}
+
+.products-page .cta h2 {
+  color: #fff;
 }
 
 .products-page .page-hero h1 {
@@ -1517,7 +1521,7 @@ textarea {
     grid-template-columns: 1fr
   }
 
-  .feature-grid.capsule-feature-grid {
+  .feature-grid.feature-grid-four {
     grid-template-columns: 1fr
   }
 
