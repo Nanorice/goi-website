@@ -537,6 +537,11 @@ img {
   gap: 18px
 }
 
+.feature-grid.capsule-feature-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: auto
+}
+
 .feature {
   border: 1px solid var(--line);
   border-radius: 22px;
@@ -1509,6 +1514,10 @@ textarea {
   .formgrid,
   .statrow,
   .footer-grid {
+    grid-template-columns: 1fr
+  }
+
+  .feature-grid.capsule-feature-grid {
     grid-template-columns: 1fr
   }
 
