@@ -182,10 +182,13 @@ const chineseTranslations = new Map(Object.entries({
   "Technical files available for review.": "提供技术文件供审核。",
   "These files are included in this first website build as direct PDF downloads. We can later decide which should remain public and which should be available only on request.": "本网站初始版本提供这些文件的 PDF 直接下载。之后可再决定哪些文件继续公开，哪些仅按需提供。",
   "Golden Ocean AOS Catalog": "Golden Ocean AOS 产品目录",
+  "First page preview of the Golden Ocean AOS Catalog PDF": "Golden Ocean AOS 产品目录 PDF 首页预览",
   "Product overview, applications and core technical indicators →": "产品概述、应用及主要技术指标 →",
   "DK-AOS Product Brochure": "DK-AOS 产品手册",
+  "First page preview of the DK-AOS Product Brochure PDF": "DK-AOS 产品手册 PDF 首页预览",
   "Manufacturer background, specifications and research context →": "制造商背景、规格及研究资料 →",
   "Air Transport Classification": "航空运输分类",
+  "First page preview of the Air Transport Classification PDF": "航空运输分类报告 PDF 首页预览",
   "2026 transport identification/classification report →": "2026 年运输识别/分类报告 →",
   "Need a sample, specification or commercial quote?": "需要样品、规格或商业报价？",
   "Tell us the application, format and approximate annual volume you are evaluating.": "请告知您正在评估的应用、剂型及预估年用量。",
@@ -216,7 +219,95 @@ const chineseTranslations = new Map(Object.entries({
   "View details": "查看详情",
   "Download PDF ↓": "下载 PDF ↓",
   "Close details": "关闭详情",
-  "A matching detail image has not been identified for this model.": "目前尚未找到此型号对应的详细图。"
+  "A matching detail image has not been identified for this model.": "目前尚未找到此型号对应的详细图。",
+  "Smart Lock | Golden Ocean Industrial": "智能门锁 | Golden Ocean Industrial",
+  "Smart Lock Product Presentation | Golden Ocean Industrial": "智能门锁产品介绍 | Golden Ocean Industrial",
+  "Other Products | Golden Ocean Industrial": "其他产品 | Golden Ocean Industrial",
+  "Fire Door | Golden Ocean Industrial": "防火门 | Golden Ocean Industrial",
+  "Fire Door Product Presentation | Golden Ocean Industrial": "防火门产品介绍 | Golden Ocean Industrial",
+  "Aluminum & Wood Door Product Presentation | Golden Ocean Industrial": "铝木门产品介绍 | Golden Ocean Industrial",
+  "Cable | Golden Ocean Industrial": "电缆 | Golden Ocean Industrial",
+  "Coating | Golden Ocean Industrial": "涂料 | Golden Ocean Industrial",
+  "About Golden Ocean Industrial Co., Ltd., a British Columbia company supplying marine-derived ingredients and capsule solutions.": "关于 Golden Ocean Industrial Co., Ltd.：这是一家位于不列颠哥伦比亚省、供应海洋来源原料及胶囊解决方案的公司。",
+  "Aluminum and wood door product presentation from Golden Ocean Industrial.": "Golden Ocean Industrial 的铝木门产品介绍。",
+  "Detailed entry doors product presentation from Golden Ocean Industrial.": "Golden Ocean Industrial 的入户门详细产品介绍。",
+  "Detailed smart lock product presentation from Golden Ocean Industrial.": "Golden Ocean Industrial 的智能门锁详细产品介绍。",
+  "Vegetarian HPMC empty capsule shells in sizes 00, 0 and 1 for Canadian manufacturers.": "为加拿大制造商提供 00、0 和 1 号植物来源 HPMC 空心胶囊壳。",
+  "Smart lock solutions from Golden Ocean Industrial.": "Golden Ocean Industrial 提供的智能门锁解决方案。",
+  "Smart lock, cable, fire door and coating solutions from Golden Ocean Industrial.": "Golden Ocean Industrial 提供的智能门锁、电缆、防火门及涂料解决方案。",
+  "Fire door solutions from Golden Ocean Industrial.": "Golden Ocean Industrial 提供的防火门解决方案。",
+  "Cable solutions from Golden Ocean Industrial.": "Golden Ocean Industrial 提供的电缆解决方案。",
+  "Coating solutions from Golden Ocean Industrial.": "Golden Ocean Industrial 提供的涂料解决方案。",
+  "Other Products": "其他产品",
+  "Smart Locker, Cable, Fire Doors": "智能门锁、电缆、防火门",
+  "Smart Lock": "智能门锁",
+  "Cable": "电缆",
+  "Fire Door": "防火门",
+  "Coating": "涂料",
+  "Product carousel controls": "产品轮播控制",
+  "Previous products": "上一组产品",
+  "Next products": "下一组产品",
+  "Product carousel": "产品轮播",
+  "Secure access solutions for modern residential and commercial spaces.": "为现代住宅及商业空间提供安全门禁解决方案。",
+  "Explore smart locks →": "了解智能门锁 →",
+  "Reliable cable solutions for commercial and industrial applications.": "为商业及工业应用提供可靠的电缆解决方案。",
+  "Explore cables →": "了解电缆 →",
+  "Fire-rated door solutions for safety-focused building projects.": "为注重安全的建筑项目提供防火门解决方案。",
+  "Explore fire doors →": "了解防火门 →",
+  "Protective coating solutions for industrial and commercial surfaces.": "为工业及商业表面提供防护涂料解决方案。",
+  "Explore coatings →": "了解涂料 →",
+  "B2B": "企业客户",
+  "In addition to our core product lines, Golden Ocean": "除核心产品系列外，Golden Ocean",
+  "also manufactures and supplies a range of other industrial": "还生产并供应多种其他工业",
+  "products to meet diverse commercial needs.": "产品，以满足多样化的商业需求。",
+  "Explore our Category below to learn more about our": "请浏览下方类别，进一步了解我们的",
+  "additional offerings.": "其他产品。",
+  "Explore Other Products": "探索其他产品",
+  "Our Other Products": "我们的其他产品",
+  "Four core product categories for commercial and industrial projects.": "面向商业及工业项目的四大产品类别。",
+  "View More": "查看更多",
+  "Home / Products / Other Products": "首页 / 产品 / 其他产品",
+  "Home / Products / Other Products / Smart Lock": "首页 / 产品 / 其他产品 / 智能门锁",
+  "Home / Products / Other Products / Fire Door": "首页 / 产品 / 其他产品 / 防火门",
+  "Home / Products / Other Products / Cable": "首页 / 产品 / 其他产品 / 电缆",
+  "Home / Products / Other Products / Coating": "首页 / 产品 / 其他产品 / 涂料",
+  "Home / Products / Other Products / Fire Door / Presentation": "首页 / 产品 / 其他产品 / 防火门 / 产品介绍",
+  "Home / Products / Other Products / Fire Door / Aluminum & Wood Doors / Presentation": "首页 / 产品 / 其他产品 / 防火门 / 铝木门 / 产品介绍",
+  "Home / Products / Other Products / Smart Lock / Presentation": "首页 / 产品 / 其他产品 / 智能门锁 / 产品介绍",
+  "Smart Lock Product Range": "智能门锁系列",
+  "Explore our available smart lock models. Each model number is shown below its product image.": "了解我们提供的智能门锁型号。每个型号均标注在产品图片下方。",
+  "Smart Lock Product Presentation": "智能门锁产品介绍",
+  "Smart Lock Product Presentation cover": "智能门锁产品介绍封面",
+  "Aluminum & Wood Door Product Presentation": "铝木门产品介绍",
+  "This presentation contains detailed product specifications, features, and application information.": "本产品介绍包含详细的产品规格、功能及应用信息。",
+  "Smart Lock product presentation video": "智能门锁产品介绍视频",
+  "Smart Lock Model Selection": "智能门锁型号选择",
+  "Golden Ocean Entry Doors 2026": "Golden Ocean 2026 入户门系列",
+  "Golden Ocean Entry Doors 2026 presentation cover": "Golden Ocean 2026 入户门系列介绍封面",
+  "Fire Door Product Presentation": "防火门产品介绍",
+  "An overview of Golden Ocean entry doors, product features, and specifications.": "Golden Ocean 入户门、产品特点及规格概览。",
+  "Explore the complete Golden Ocean entry doors product presentation.": "查看完整的 Golden Ocean 入户门产品介绍。",
+  "Aluminum & Wood Doors": "铝木门",
+  "An introduction to Golden Ocean aluminum and wood door designs and product options.": "介绍 Golden Ocean 铝木门的设计及产品选项。",
+  "Golden Ocean Aluminum & Wood Doors": "Golden Ocean 铝木门系列",
+  "Golden Ocean Aluminum & Wood Doors presentation cover": "Golden Ocean 铝木门系列介绍封面",
+  "Explore the aluminum and wood door product presentation.": "查看铝木门产品介绍。",
+  "View Details →": "查看详情 →",
+  "Fire Door Product Video": "防火门产品视频",
+  "Fire door product video": "防火门产品视频",
+  "Your browser does not support HTML video.": "您的浏览器不支持 HTML 视频。",
+  "UL Fire Door Certificates": "UL 防火门证书",
+  "View the UL 90-minute fire door certificate": "查看 UL 90 分钟防火门证书",
+  "UL 90-minute fire door certificate cover": "UL 90 分钟防火门证书封面",
+  "View the UL 60-minute fire door certificate": "查看 UL 60 分钟防火门证书",
+  "UL 60-minute fire door certificate cover": "UL 60 分钟防火门证书封面",
+  "Home / Products / Other Products / Aluminum & Wood Doors / Presentation": "首页 / 产品 / 其他产品 / 铝木门 / 产品介绍",
+  "Cable Product Presentation": "电缆产品介绍",
+  "Wire Cable Selection Guide": "电线电缆选型指南",
+  "Coatings Promotional Video": "涂料宣传视频",
+  "Golden Ocean coatings promotional video": "Golden Ocean 涂料宣传视频",
+  "Coating Product Presentation": "涂料产品介绍",
+  "Golden Ocean Coatings Product Guide": "Golden Ocean 涂料产品指南"
 }));
 
 const menuBtn = document.querySelector('.menu-toggle');
@@ -326,12 +417,14 @@ if (productCarousel) {
     const gap = parseFloat(getComputedStyle(productCarousel).gap) || 0;
     return originalCards.reduce((width, card) => {
       return width + card.getBoundingClientRect().width;
-    }, 0) + originalCards.length * gap;
+    }, 0) + Math.max(0, originalCards.length - 1) * gap;
   };
+  let manualScrollUntil = 0;
 
   const moveCarousel = (direction) => {
     const step = getCardStep();
     const loopWidth = getLoopWidth();
+    manualScrollUntil = performance.now() + 700;
 
     if (direction > 0 && productCarousel.scrollLeft >= loopWidth - 2) {
       productCarousel.scrollTo({ left: 0, behavior: 'smooth' });
@@ -355,10 +448,12 @@ if (productCarousel) {
     scrollAccumulator += carouselSpeed * elapsed;
     const pixelStep = Math.floor(scrollAccumulator);
     scrollAccumulator -= pixelStep;
-    let nextScroll = productCarousel.scrollLeft + pixelStep;
-    const loopWidth = getLoopWidth();
-    if (nextScroll >= loopWidth) nextScroll -= loopWidth;
-    productCarousel.scrollLeft = nextScroll;
+    if (timestamp >= manualScrollUntil) {
+      let nextScroll = productCarousel.scrollLeft + pixelStep;
+      const loopWidth = getLoopWidth();
+      if (nextScroll >= loopWidth) nextScroll -= loopWidth;
+      productCarousel.scrollLeft = nextScroll;
+    }
     window.requestAnimationFrame(animateCarousel);
   };
 
@@ -381,8 +476,24 @@ const originalTitle = document.title;
 
 function translatedText(value, language) {
   const trimmed = value.trim();
-  const translation = chineseTranslations.get(trimmed.replace(/\s+/g, ' '));
-  if (!translation) return value;
+  const normalized = trimmed.replace(/\s+/g, ' ');
+  let translation = chineseTranslations.get(normalized);
+  if (!translation) {
+    const presentationPage = normalized.match(/^(.*) - Page (\d+)$/);
+    const presentationTitle = presentationPage && chineseTranslations.get(presentationPage[1]);
+    const smartLockDetailLabel = normalized.match(/^View (.+) detail images$/);
+    const smartLockAlt = normalized.match(/^(.+) smart lock$/);
+
+    if (presentationTitle) {
+      translation = `${presentationTitle} - 第 ${presentationPage[2]} 页`;
+    } else if (smartLockDetailLabel) {
+      translation = `查看 ${smartLockDetailLabel[1]} 详细图片`;
+    } else if (smartLockAlt) {
+      translation = `${smartLockAlt[1]} 智能门锁`;
+    } else {
+      return value;
+    }
+  }
   const start = value.indexOf(trimmed);
   return `${value.slice(0, start)}${language === 'zh-CN' ? translation : trimmed}${value.slice(start + trimmed.length)}`;
 }

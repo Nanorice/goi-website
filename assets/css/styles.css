@@ -1310,10 +1310,22 @@ img {
 }
 
 .download {
+  display: block;
   border: 1px solid var(--line);
   border-radius: 18px;
   padding: 20px;
-  background: white
+  background: white;
+  text-decoration: none;
+}
+
+.download-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  background: #f4f6f8;
+  object-fit: contain;
 }
 
 .download strong {
